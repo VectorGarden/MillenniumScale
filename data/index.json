@@ -5,21 +5,21 @@
       "file": "data/banlists.json",
       "kind": "banlist",
       "schema": "millennium-scale/banlists@1",
-      "generated": "2026-11-22T16:05:34.235Z",
+      "generated": "2026-12-09T22:36:41.578Z",
       "source": "https://ygo.anihelp.co.uk"
     },
     {
       "file": "data/genesys.json",
       "kind": "points",
       "schema": "millennium-scale/genesys@1",
-      "generated": "2026-10-17T17:26:06.509Z",
+      "generated": "2026-12-09T22:36:42.459Z",
       "source": "https://www.yugioh-card.com/en/genesys/"
     },
     {
       "file": "data/genesys-ocg.json",
       "kind": "points",
       "schema": "millennium-scale/genesys@1",
-      "generated": "2026-10-17T17:07:59.876Z",
+      "generated": "2026-12-09T22:38:18.184Z",
       "source": "https://www.yugioh-card.com/japan/howto/genesys/"
     }
   ],
@@ -68,12 +68,12 @@
       "key": "GEN",
       "name": "Genesys",
       "file": "data/genesys.json",
-      "lists": 13,
+      "lists": 14,
       "oldest": "2025-09-22",
       "current": {
-        "id": "GEN-2026-10-08",
-        "date": "2026-10-08",
-        "entries": 750
+        "id": "GEN-2026-12-09",
+        "date": "2026-12-09",
+        "entries": 785
       }
     },
     {
@@ -81,12 +81,12 @@
       "key": "GEN-OCG",
       "name": "Genesys (OCG)",
       "file": "data/genesys-ocg.json",
-      "lists": 3,
+      "lists": 4,
       "oldest": "2026-06-01",
       "current": {
-        "id": "GEN-OCG-2026-10-01",
-        "date": "2026-10-01",
-        "entries": 1091
+        "id": "GEN-OCG-2026-12-01",
+        "date": "2026-12-01",
+        "entries": 1107
       }
     }
   ]
